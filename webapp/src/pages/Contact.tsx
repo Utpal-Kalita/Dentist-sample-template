@@ -5,10 +5,8 @@ export default function Contact() {
     const [formData, setFormData] = useState({
         name: '',
         phone: '',
-        email: '',
         date: '',
-        service: '',
-        message: ''
+        service: ''
     });
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
@@ -19,7 +17,7 @@ export default function Contact() {
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
         alert('Thank you for booking! We will contact you shortly to confirm your appointment.');
-        setFormData({ name: '', phone: '', email: '', date: '', service: '', message: '' });
+        setFormData({ name: '', phone: '', date: '', service: '' });
     };
 
     return (
@@ -43,46 +41,36 @@ export default function Contact() {
                     <div className="flex-1">
                         <h2 className="text-3xl font-bold text-heading dark:text-slate-100 mb-8">Book an Appointment</h2>
                         <form onSubmit={handleSubmit} className="space-y-6">
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div className="grid grid-cols-1 gap-6">
                                 <div className="space-y-2">
                                     <label htmlFor="name" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Full Name</label>
                                     <input required type="text" id="name" name="name" value={formData.name} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white" placeholder="John Doe" />
                                 </div>
                                 <div className="space-y-2">
                                     <label htmlFor="phone" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Phone Number</label>
-                                    <input required type="tel" id="phone" name="phone" value={formData.phone} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white" placeholder="+1 (555) 000-0000" />
+                                    <input required type="tel" id="phone" name="phone" value={formData.phone} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white" placeholder="+91 97069 47440" />
                                 </div>
                             </div>
 
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                 <div className="space-y-2">
-                                    <label htmlFor="email" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Email Address</label>
-                                    <input required type="email" id="email" name="email" value={formData.email} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white" placeholder="john@example.com" />
+                                    <label htmlFor="service" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Interested Service</label>
+                                    <select required id="service" name="service" value={formData.service} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white appearance-none">
+                                        <option value="" disabled>Select a treatment...</option>
+                                        {servicesData.map(s => (
+                                            <option key={s.id} value={s.id}>{s.title}</option>
+                                        ))}
+                                        <option value="other">General Consultation</option>
+                                    </select>
                                 </div>
                                 <div className="space-y-2">
-                                    <label htmlFor="date" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Preferred Date</label>
-                                    <input required type="date" id="date" name="date" value={formData.date} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white" />
+                                    <label htmlFor="date" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Preferred Date (Optional)</label>
+                                    <input type="date" id="date" name="date" value={formData.date} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white" />
                                 </div>
-                            </div>
-
-                            <div className="space-y-2">
-                                <label htmlFor="service" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Select Service</label>
-                                <select required id="service" name="service" value={formData.service} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white appearance-none">
-                                    <option value="" disabled>Select a treatment...</option>
-                                    {servicesData.map(s => (
-                                        <option key={s.id} value={s.id}>{s.title}</option>
-                                    ))}
-                                    <option value="other">General Consultation / Other</option>
-                                </select>
-                            </div>
-
-                            <div className="space-y-2">
-                                <label htmlFor="message" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Additional Message</label>
-                                <textarea id="message" name="message" value={formData.message} onChange={handleChange} rows={4} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white resize-none" placeholder="Tell us about your dental concerns..."></textarea>
                             </div>
 
                             <button type="submit" className="w-full bg-accent text-white font-bold text-lg py-4 rounded-xl shadow-xl shadow-accent/20 hover:bg-accent/90 transition-all hover:-translate-y-1">
-                                Book Appointment
+                                Book Now
                             </button>
                         </form>
                     </div>

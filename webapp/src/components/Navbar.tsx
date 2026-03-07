@@ -30,8 +30,8 @@ export default function Navbar() {
                         key={link.name}
                         to={link.path}
                         className={`text-sm font-medium transition-colors hover:text-primary ${location.pathname === link.path
-                                ? 'text-primary font-bold'
-                                : 'text-slate-600 dark:text-slate-300'
+                            ? 'text-primary font-bold'
+                            : 'text-slate-600 dark:text-slate-300'
                             }`}
                     >
                         {link.name}
@@ -41,6 +41,13 @@ export default function Navbar() {
 
             {/* Desktop CTA */}
             <div className="flex items-center gap-4">
+                <a
+                    href="tel:+919706947440"
+                    className="hidden lg:flex items-center gap-2 text-primary font-bold hover:text-primary/80 transition-colors mr-2"
+                >
+                    <span className="material-symbols-outlined">call</span>
+                    +91 9706 947440
+                </a>
                 <Link
                     to="/contact"
                     className="hidden sm:flex items-center justify-center rounded-lg h-10 px-6 bg-accent text-white text-sm font-bold transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-accent/20"
@@ -70,9 +77,17 @@ export default function Navbar() {
                             {link.name}
                         </Link>
                     ))}
+                    <a
+                        href="tel:+919706947440"
+                        className="mt-6 flex items-center justify-center gap-2 rounded-lg h-12 w-[90%] bg-primary/10 text-primary font-bold"
+                        onClick={() => setIsOpen(false)}
+                    >
+                        <span className="material-symbols-outlined">call</span>
+                        Call +91 9706 947440
+                    </a>
                     <Link
                         to="/contact"
-                        className="mt-4 flex items-center justify-center rounded-lg h-12 w-[90%] bg-accent text-white font-bold"
+                        className="mt-3 flex items-center justify-center rounded-lg h-12 w-[90%] bg-accent text-white font-bold shadow-lg shadow-accent/20"
                         onClick={() => setIsOpen(false)}
                     >
                         Book Appointment

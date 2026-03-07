@@ -5,8 +5,8 @@ export default function Homepage() {
     return (
         <div className="w-full">
             {/* Hero Section */}
-            <section className="relative px-6 lg:px-20 py-12 lg:py-24 overflow-hidden">
-                <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12">
+            <section className="relative px-6 lg:px-20 py-4 lg:py-24 overflow-hidden">
+                <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
                     {/* Hero Content */}
                     <div className="flex flex-col gap-6 lg:w-1/2 z-10">
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider w-max">

@@ -8,7 +8,7 @@ export default function Homepage() {
             <section className="relative px-6 lg:px-20 py-4 lg:py-24 overflow-hidden">
                 <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
                     {/* Hero Content */}
-                    <div className="flex flex-col gap-6 lg:w-1/2 z-10">
+                    <div className="flex flex-col gap-4 lg:gap-6 lg:w-1/2 z-10">
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider w-max">
                             <span className="relative flex h-2 w-2">
                                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
@@ -17,19 +17,19 @@ export default function Homepage() {
                             Top-Rated Dental Clinic
                         </div>
 
-                        <h1 className="text-heading dark:text-slate-100 text-5xl lg:text-7xl font-black leading-tight tracking-tight">
+                        <h1 className="text-heading dark:text-slate-100 text-4xl lg:text-7xl font-black leading-tight tracking-tight">
                             Expert Dental Care for a <span className="text-primary">Brighter Smile</span>
                         </h1>
 
-                        <p className="text-slate-600 dark:text-slate-400 text-lg lg:text-xl max-w-xl leading-relaxed">
+                        <p className="text-slate-600 dark:text-slate-400 text-base lg:text-xl max-w-xl leading-relaxed">
                             Experience world-class dental treatments at Dentocare Superspeciality Clinic. We combine state-of-the-art technology with compassionate patient care.
                         </p>
 
-                        <div className="flex flex-wrap gap-4 mt-4">
-                            <Link to="/contact" className="flex min-w-[180px] items-center justify-center rounded-lg h-14 px-8 bg-accent text-white text-base font-bold shadow-xl shadow-accent/30 hover:bg-accent/90 transition-all">
+                        <div className="flex flex-col sm:flex-row flex-wrap gap-3 mt-2 lg:mt-4">
+                            <Link to="/contact" className="flex w-full sm:w-auto min-w-[180px] items-center justify-center rounded-lg h-12 lg:h-14 px-8 bg-accent text-white text-base font-bold shadow-xl shadow-accent/30 hover:bg-accent/90 transition-all">
                                 Book Appointment
                             </Link>
-                            <Link to="/services" className="flex min-w-[180px] items-center justify-center rounded-lg h-14 px-8 border-2 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-base font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+                            <Link to="/services" className="flex w-full sm:w-auto min-w-[180px] items-center justify-center rounded-lg h-12 lg:h-14 px-8 border-2 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-base font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
                                 View Services
                             </Link>
                         </div>

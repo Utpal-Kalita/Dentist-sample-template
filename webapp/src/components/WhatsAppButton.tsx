@@ -1,18 +1,28 @@
-export default function WhatsAppButton() {
-    const phoneNumber = "15550001234";
-    const message = "Hi, I'd like to book a dental appointment";
+import { useEffect, useState } from 'react';
+import { FloatingWhatsApp } from '@carlos8a/react-whatsapp-floating-button';
 
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+export default function WhatsAppButton() {
+    const [isVisible, setIsVisible] = useState(false);
+
+    useEffect(() => {
+        const timer = setTimeout(() => {
+            setIsVisible(true);
+        }, 1000);
+        return () => clearTimeout(timer);
+    }, []);
 
     return (
-        <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:bg-[#1da851] hover:scale-110 active:scale-95 transition-all flex items-center justify-center animate-bounce-slow"
-            aria-label="Chat on WhatsApp"
+        <div
+            className="fixed z-50 transition-opacity duration-1000 ease-in-out"
+            style={{ opacity: isVisible ? 1 : 0, pointerEvents: isVisible ? 'auto' : 'none' }}
         >
-            <span className="material-symbols-outlined text-3xl">chat</span>
-        </a>
+            <FloatingWhatsApp
+                phoneNumber="+919706947440"
+                accountName="Dentocare Superspeciality"
+                statusMessage="Available Mon–Sat 9am–7pm"
+                initialMessageByClient="Hi, I'd like to book a dental appointment"
+                tooltipText="Chat with us on WhatsApp"
+            />
+        </div>
     );
 }

@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Force class-based dark mode instead of OS preference */
+@custom-variant dark (&:is(.dark *));
+
 @theme {
   --color-primary: #113d69;
   --color-accent: #E8534A;

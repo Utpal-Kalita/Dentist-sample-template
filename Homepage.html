@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#113d69",
+                        "accent": "#E8534A",
+                        "heading": "#1A3C5E",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#121920",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-white dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 px-6 lg:px-20 py-4 sticky top-0 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md z-50">
+<div class="flex items-center gap-2">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">dentistry</span>
+</div>
+<h2 class="text-heading dark:text-slate-100 text-xl font-bold tracking-tight">Dentocare</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Specialists</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Testimonials</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center justify-center rounded-lg h-10 px-6 bg-accent text-white text-sm font-bold transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-accent/20">
+                    Book Appointment
+                </button>
+<button class="md:hidden text-slate-900 dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative px-6 lg:px-20 py-12 lg:py-24 overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12">
+<div class="flex flex-col gap-6 lg:w-1/2 z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                            Top-Rated Dental Clinic
+                        </div>
+<h1 class="text-heading dark:text-slate-100 text-5xl lg:text-7xl font-black leading-tight tracking-tight">
+                            Expert Dental Care for a <span class="text-primary">Brighter Smile</span>
+</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg lg:text-xl max-w-xl leading-relaxed">
+                            Experience world-class dental treatments at Dentocare Superspeciality Clinic. We combine state-of-the-art technology with compassionate patient care.
+                        </p>
+<div class="flex flex-wrap gap-4 mt-4">
+<button class="flex min-w-[180px] items-center justify-center rounded-lg h-14 px-8 bg-accent text-white text-base font-bold shadow-xl shadow-accent/30 hover:bg-accent/90 transition-all">
+                                Get Started Today
+                            </button>
+<button class="flex min-w-[180px] items-center justify-center rounded-lg h-14 px-8 border-2 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-base font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+                                View Our Results
+                            </button>
+</div>
+<div class="flex items-center gap-4 pt-4">
+<div class="flex -space-x-3">
+<img class="size-10 rounded-full border-2 border-white dark:border-slate-900 object-cover" data-alt="Portrait of a female dentist smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM7hMllKTi8_cuoPyzZWQ-kf_rLGm-MpOGN0CxdGZSGtQUSRfL6RpbHW5rIvthfQMrgysEPw6x5JKjvBaGI0SOGk6P396DeOYmJAczNYauecbqjxGL1wCUWpHGQdOD1sbTmLqns3BkSjqrArob-dyBRiOiEA6Dt7S4DwTcvtOh2fEqvk1qvsAi41j1_PuDh6GdOYiEoJ7K4h07qDE687mBO8W5yc5xMR-CoQR0Axg3WlPjirpKaE30s1Kb1fGlcTKBFQ0z0NXOmzQ"/>
+<img class="size-10 rounded-full border-2 border-white dark:border-slate-900 object-cover" data-alt="Portrait of a male healthcare professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOrA5EvkrhrM11ysU3k_WyPlmwHJbWtqK2d8L5aXH2gT9-QrVMIyGLkfz3pj_c2epQssSekKx-HrL7nhL9NcP7ZuHsTM3GV876BVbgP_k7Qk04B065O7c0sq7GKe9hDWlXviBrYcRZSmzpK8Rf3trmF0hIMvyG_OPn4fCpu_1Bdk-QaAuosnX00i4L_9nVN77lD99PwiLNoFPa2WhDTDnQXyXD2G4vyysoS26JZOT2Bhf5oGi4CRYr5EYLHYNybBzMolXdZMHYr7c"/>
+<img class="size-10 rounded-full border-2 border-white dark:border-slate-900 object-cover" data-alt="Female doctor in clinical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7flYpYAPqSbcbQi07jNRgyfb5lbVZoL5z06hSvKQVMLrN6nY_xvUW2OCrmr22QxlfOh5PiX3XrLxFsBxI5ZpU40NFP3FPn5zTF-y-meJLHFP17LzTXa7emR2Hl5O9bvLDGfz8f2HXvokWRQkUbh0RMT41xcBpWOLpVW5GhNFlP-cbM83gsL5ZrZZmj-hmlPpWX5dWBN16_7CdLwVHM2eCPGSjlMAuhEmeWPS_y0djXGyequRNuWQHafy-Au6hGmnZPH2GMAziw1A"/>
+</div>
+<div class="text-sm">
+<span class="font-bold text-slate-900 dark:text-white">5,000+</span>
+<span class="text-slate-500 dark:text-slate-400">Happy Patients</span>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative">
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-accent/5 rounded-full blur-3xl"></div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl transform rotate-2">
+<img class="w-full h-[500px] object-cover" data-alt="Modern dental surgery room with equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPVlXKXpvVZpc-hS9Wk2-cF55Vwvg9z0RASwlpU61UGzp-Y8_BBJDrf4oDIOmASifFuLIXHZ9BJmK_4EOLIgYuW2GFazBEjCW4tvDHkheMja94n4jaV1v8Empx3On72UHyT3hKvOOdCM3wN_FwcWS0p7Ppk7nxgDIQS-y0zUKX79f2JCg8t-nT7bIKm1xC665omuYfkA_WtVuIj3ec4TcUvaU87PIGK_qAt7PHzhp9TTuj1wmC7qlV0d07w2AD0SFNTByf7ekZ_2E"/>
+</div>
+<div class="absolute bottom-10 -left-6 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-xl flex items-center gap-4 border border-slate-100 dark:border-slate-700 animate-bounce-slow">
+<div class="size-12 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Safe &amp; Secure</p>
+<p class="text-sm font-bold text-slate-900 dark:text-white">ISO Certified Clinic</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-slate-50 dark:bg-slate-900/50 py-20 px-6 lg:px-20">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-12">
+<div class="flex flex-col gap-3">
+<h2 class="text-heading dark:text-slate-100 text-3xl lg:text-4xl font-bold tracking-tight">Our Specialty Services</h2>
+<p class="text-slate-600 dark:text-slate-400 max-w-lg">Providing comprehensive dental solutions tailored to your unique needs using the latest medical innovations.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 hover:underline" href="#">
+                            View all services <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-white dark:bg-slate-800 p-8 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all group">
+<div class="size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">orthopedics</span>
+</div>
+<h3 class="text-heading dark:text-white text-xl font-bold mb-3">Orthodontics</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">Expert alignment and corrective procedures for a perfect smile and healthy bite.</p>
+<a class="text-primary font-semibold text-sm inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform" href="#">Learn more <span class="material-symbols-outlined text-base">east</span></a>
+</div>
+<div class="bg-white dark:bg-slate-800 p-8 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all group">
+<div class="size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">dentistry</span>
+</div>
+<h3 class="text-heading dark:text-white text-xl font-bold mb-3">Dental Implants</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">Restore your confidence with durable, natural-looking tooth replacements.</p>
+<a class="text-primary font-semibold text-sm inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform" href="#">Learn more <span class="material-symbols-outlined text-base">east</span></a>
+</div>
+<div class="bg-white dark:bg-slate-800 p-8 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all group">
+<div class="size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">auto_fix_high</span>
+</div>
+<h3 class="text-heading dark:text-white text-xl font-bold mb-3">Cosmetic Dentistry</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">Smile makeovers including whitening, veneers, and aesthetic reshaping.</p>
+<a class="text-primary font-semibold text-sm inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform" href="#">Learn more <span class="material-symbols-outlined text-base">east</span></a>
+</div>
+<div class="bg-white dark:bg-slate-800 p-8 rounded-2xl border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all group">
+<div class="size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+</div>
+<h3 class="text-heading dark:text-white text-xl font-bold mb-3">Root Canal</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">Advanced endodontic therapy to save your natural teeth with minimal discomfort.</p>
+<a class="text-primary font-semibold text-sm inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform" href="#">Learn more <span class="material-symbols-outlined text-base">east</span></a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-20 overflow-hidden relative">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-center">
+<div class="lg:w-1/2 grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<div class="rounded-2xl overflow-hidden shadow-lg h-64">
+<img class="w-full h-full object-cover" data-alt="Dental professional examining an X-ray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWJ6iEI4jHdzuGAgYr-Lt9ClW-MxfiTWwArCtqoYa48XqK-a6vu-nrlyeaxWZ387EL2Q6VeZZHaroQelNFXGkK6miVz45jgtOtGxGEzuVMVRKsdX3mA_gIZDGvYTOiGSXWgmVDEvgDHFJ-1Ad9om1gdNAwx6EnW2doGtcE6Mu9JpAepqyjHo8ZrAGhecCLjQlaN-3XFFF6czKHX9BV8ZhZbsoB2oLrY5isWB3jHRsORqgugJsslsuV1JnuKPAZIk87quFBlB9ewic"/>
+</div>
+<div class="bg-accent p-8 rounded-2xl text-white">
+<p class="text-4xl font-bold mb-1">15+</p>
+<p class="text-sm opacity-90 font-medium">Years of Excellence</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="bg-primary p-8 rounded-2xl text-white">
+<p class="text-4xl font-bold mb-1">20k+</p>
+<p class="text-sm opacity-90 font-medium">Successful Surgeries</p>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-lg h-80">
+<img class="w-full h-full object-cover" data-alt="Friendly dentist talking to a child patient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJPRzRPHG9i4c65g9pDQIjV5KXjoNf6Twm6lAnH_8PbMX0NWpPOuo6Ah63vXcQApjQm_gQ2L8sRHbzFTxS3vGkgdiQkk5JU0ssoFXt8JM3S2fcNSBjhsOD_UCCoL4uOCZb1ZwVMyf3IaBtKKp0ZZ1xsVwNX5hUSHQbHEpXZ8eg84N4RVBWvvVYbhcbqDNdxV-KCoW68HSNdFO-FHzNjZGmZ9HJ0kD8K6ReVbFfb9XggdBcgKcJVl-khTnwLqPcCRuv5UK-AO0TeVU"/>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 flex flex-col gap-8">
+<div class="space-y-4">
+<h2 class="text-heading dark:text-slate-100 text-4xl lg:text-5xl font-bold tracking-tight leading-tight">Why Choose Dentocare?</h2>
+<p class="text-slate-600 dark:text-slate-400 text-lg">We provide the highest quality dental care using state-of-the-art technology in a comfortable, anxiety-free environment.</p>
+</div>
+<div class="space-y-6">
+<div class="flex gap-4 p-4 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900/40">
+<div class="size-12 rounded-lg bg-primary/10 flex-shrink-0 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">clinical_notes</span>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg mb-1">Expert Specialists</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Our team consists of internationally trained, highly qualified dental surgeons and orthodontists.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900/40">
+<div class="size-12 rounded-lg bg-primary/10 flex-shrink-0 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg mb-1">Modern Technology</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">We use 3D imaging, digital diagnostic tools, and laser dentistry for precise and painless treatments.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900/40">
+<div class="size-12 rounded-lg bg-primary/10 flex-shrink-0 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">volunteer_activism</span>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-bold text-lg mb-1">Patient-Centric Approach</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">We focus on your comfort and long-term oral health, creating customized treatment plans for every patient.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-primary py-24 px-6 lg:px-20 text-white overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-5 pointer-events-none">
+<svg height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+<path d="M0,0 L100,0 L100,100 Z" fill="currentColor"></path>
+</svg>
+</div>
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl lg:text-5xl font-bold tracking-tight">Patient Testimonials</h2>
+<p class="text-white/70 max-w-2xl mx-auto text-lg">See why thousands of patients trust Dentocare for their family's dental health and beautiful smiles.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/10 flex flex-col justify-between">
+<div>
+<div class="flex text-accent mb-6">
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+</div>
+<p class="text-lg italic leading-relaxed mb-8 text-white/90">"The staff at Dentocare made me feel so comfortable. My root canal was completely painless, and the results are amazing. I can't recommend them enough!"</p>
+</div>
+<div class="flex items-center gap-4">
+<img class="size-12 rounded-full object-cover border-2 border-white/20" data-alt="Portrait of a female patient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp3-yR4ND104M-j8lT_l4SqFaHKlshg7soPNiA6a81ssJ1LbbjYoJlVN6GMO7vMoFs1k9wxEGxpWfUrtzEKKFr6G-ti2uYi4gfOoLF14f4zJf_7nVDe5D8Hd1_d0HHc-k87A1W7950e5_uggNqIC9wf_ERctyY1KelsgCjsVAT4A_C4NWi-f4MaY6WZKK5tr-kzMyOXuyPHU8cWcuAqI8BIGqWYVnSY6OFbLZjXSVmKhNNx_SRziNhP-vAHnblIvdxOllir5__kKM"/>
+<div>
+<p class="font-bold">Sarah Jenkins</p>
+<p class="text-sm opacity-60">Architect</p>
+</div>
+</div>
+</div>
+<div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/10 flex flex-col justify-between">
+<div>
+<div class="flex text-accent mb-6">
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+</div>
+<p class="text-lg italic leading-relaxed mb-8 text-white/90">"Best dental experience I've ever had. The office is super clean and modern. Dr. Smith explained everything clearly before starting the procedure."</p>
+</div>
+<div class="flex items-center gap-4">
+<img class="size-12 rounded-full object-cover border-2 border-white/20" data-alt="Portrait of a male patient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAbAuqR3okvVj8GqhUogCbLHuCiWosgSo7w5SfzvNN4-b0lM4IVTusrV7GbaFqRwgq6H0BjJFpgkdSo-NAlY5KVLOZxVO_gXvsPXB6WygkSrlj7IInagun8MDkADsvYRQokJoOs9Z1DdEh8kOPkNv_5AHXzP9hbB9xtU5AECkU1jQoDEGVIbilBL6Rr8V7i9yyzHRF8M1G1Wlrc7IT6TZ1ZYHkP2EWOIIAkaYpYnq1B0DdU1WMs-hTWKXA4otEkEN40PmIvepUYIY"/>
+<div>
+<p class="font-bold">David Chen</p>
+<p class="text-sm opacity-60">Software Engineer</p>
+</div>
+</div>
+</div>
+<div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/10 flex flex-col justify-between">
+<div>
+<div class="flex text-accent mb-6">
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star_half</span>
+</div>
+<p class="text-lg italic leading-relaxed mb-8 text-white/90">"My kids actually enjoy going to the dentist now! The pediatric team is wonderful and so patient with young children. Truly a family-friendly clinic."</p>
+</div>
+<div class="flex items-center gap-4">
+<img class="size-12 rounded-full object-cover border-2 border-white/20" data-alt="Portrait of a happy parent" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_LC9UOg8saQFHwSGkDOY9koRk-0bvPl-WROSzCZn_9rMtjv0v5VtVS0JBPLG9dEai9_2V6lSLUKkGvj_kt9HJZBb1JZB82_znvhJm6cD70l7PX4dPNqvr2viW5oD6QzmXAjH9VtRCCNHw6kFtCE2p3YNcrtOM50YK3FuBWHb8pW8uqet9Rq_QLv0lyf7GDTfwTBDhQcTWX24eWeEPnaZ-beSiPy2DCRk5HjtFBOPOdggcOdnZleEDuPrzRoKbqc_GowVecx0qHv0"/>
+<div>
+<p class="font-bold">Emma Wilson</p>
+<p class="text-sm opacity-60">Teacher</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-20 bg-white dark:bg-background-dark">
+<div class="max-w-5xl mx-auto rounded-3xl bg-slate-50 dark:bg-slate-800/50 p-12 lg:p-20 text-center flex flex-col items-center gap-8 border border-slate-100 dark:border-slate-700">
+<h2 class="text-heading dark:text-white text-4xl lg:text-5xl font-black tracking-tight">Ready to Transform Your Smile?</h2>
+<p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl leading-relaxed">Book your initial consultation today and take the first step towards better oral health and a more confident you.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-accent text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-accent/90 shadow-xl shadow-accent/20 transition-all">
+                            Book Online Now
+                        </button>
+<button class="bg-primary text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-primary/90 shadow-xl shadow-primary/20 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">call</span> Call +1 (555) 000-1234
+                        </button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-900 text-slate-400 py-16 px-6 lg:px-20">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div class="space-y-6">
+<div class="flex items-center gap-2 text-white">
+<span class="material-symbols-outlined text-3xl text-primary">dentistry</span>
+<h2 class="text-xl font-bold">Dentocare</h2>
+</div>
+<p class="text-sm leading-relaxed">Dedicated to providing the highest quality dental healthcare to our community for over 15 years.</p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+<a class="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<svg class="size-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.058-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+</div>
+<div>
+<h3 class="text-white font-bold mb-6">Quick Links</h3>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Our Services</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Meet Our Team</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Patient Stories</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Latest Blog</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold mb-6">Clinic Hours</h3>
+<ul class="space-y-4 text-sm">
+<li class="flex justify-between"><span>Mon - Fri</span> <span class="text-white">9:00 AM - 8:00 PM</span></li>
+<li class="flex justify-between"><span>Saturday</span> <span class="text-white">10:00 AM - 4:00 PM</span></li>
+<li class="flex justify-between"><span>Sunday</span> <span class="text-white">Closed</span></li>
+<li class="pt-4 text-primary font-bold">Emergency 24/7 Available</li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold mb-6">Location</h3>
+<div class="space-y-4 text-sm">
+<p class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                            123 Dental Plaza, Health District,<br/>Chicago, IL 60601
+                        </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">phone_in_talk</span>
+                            +1 (555) 000-1234
+                        </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">mail</span>
+                            hello@dentocareclinic.com
+                        </p>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-800 text-center text-xs opacity-60">
+<p>© 2024 Dentocare Superspeciality Clinic. All rights reserved. | Privacy Policy | Terms of Service</p>
+</div>
+</footer>
+</div>
+</body></html>

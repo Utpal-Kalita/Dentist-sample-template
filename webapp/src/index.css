@@ -18,3 +18,12 @@
     font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
   }
 }
+
+/* Fix react-whatsapp-floating-button on mobile screens */
+@media (max-width: 480px) {
+  .floating-whatsapp-chatbox {
+    max-width: calc(100vw - 48px) !important;
+    right: 0 !important;
+    bottom: 80px !important;
+  }
+}

@@ -19,11 +19,25 @@
   }
 }
 
-/* Fix react-whatsapp-floating-button on mobile screens */
+/* Fix react-whatsapp-floating-button layout issues */
+.floating-whatsapp-chatbox {
+  /* Ensure the button wrapper has enough space at the bottom */
+  padding-bottom: 20px !important;
+}
+
+.floating-whatsapp-chatbox footer {
+  /* Make sure the "Start Chat" button has higher z-index and is fully visible */
+  position: relative !important;
+  z-index: 10 !important;
+  margin-top: 10px !important;
+}
+
 @media (max-width: 480px) {
   .floating-whatsapp-chatbox {
     max-width: calc(100vw - 48px) !important;
     right: 0 !important;
     bottom: 80px !important;
+    height: 400px !important;
+    /* Give it explicitly more height on mobile */
   }
 }

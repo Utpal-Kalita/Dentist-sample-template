@@ -22,7 +22,7 @@ export default function Homepage() {
                         </h1>
 
                         <p className="text-slate-600 dark:text-slate-400 text-base lg:text-xl max-w-xl leading-relaxed">
-                            Experience world-class dental treatments at Dentocare Superspeciality Clinic. We combine state-of-the-art technology with compassionate patient care.
+                            Experience world-class dental treatments at Tiniali Dental Clinic. We combine state-of-the-art technology with compassionate patient care.
                         </p>
 
                         <div className="flex flex-col sm:flex-row flex-wrap gap-3 mt-2 lg:mt-4">
@@ -104,7 +104,7 @@ export default function Homepage() {
                 <div className="max-w-7xl mx-auto relative z-10">
                     <div className="text-center mb-16 space-y-4">
                         <h2 className="text-4xl lg:text-5xl font-bold tracking-tight">Patient Testimonials</h2>
-                        <p className="text-white/70 max-w-2xl mx-auto text-lg">See why thousands of patients trust Dentocare for their family's dental health and beautiful smiles.</p>
+                        <p className="text-white/70 max-w-2xl mx-auto text-lg">See why thousands of patients trust Tiniali Dental Clinic for their family's dental health and beautiful smiles.</p>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

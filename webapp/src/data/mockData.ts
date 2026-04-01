@@ -75,7 +75,7 @@ export const testimonialsData = [
         name: "Sarah Jenkins",
         role: "Architect",
         rating: 5,
-        text: "The staff at Dentocare made me feel so comfortable. My root canal was completely painless, and the results are amazing. I can't recommend them enough!",
+        text: "The staff at Tiniali Dental Clinic made me feel so comfortable. My root canal was completely painless, and the results are amazing. I can't recommend them enough!",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAp3-yR4ND104M-j8lT_l4SqFaHKlshg7soPNiA6a81ssJ1LbbjYoJlVN6GMO7vMoFs1k9wxEGxpWfUrtzEKKFr6G-ti2uYi4gfOoLF14f4zJf_7nVDe5D8Hd1_d0HHc-k87A1W7950e5_uggNqIC9wf_ERctyY1KelsgCjsVAT4A_C4NWi-f4MaY6WZKK5tr-kzMyOXuyPHU8cWcuAqI8BIGqWYVnSY6OFbLZjXSVmKhNNx_SRziNhP-vAHnblIvdxOllir5__kKM"
     },
     {

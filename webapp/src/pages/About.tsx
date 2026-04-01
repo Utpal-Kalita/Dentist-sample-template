@@ -15,7 +15,7 @@ export default function About() {
                     }}
                 >
                     <div className="p-8 md:p-12 relative z-10">
-                        <h1 className="text-white text-4xl md:text-5xl font-black leading-tight mb-2 tracking-tight">About Dentocare</h1>
+                        <h1 className="text-white text-4xl md:text-5xl font-black leading-tight mb-2 tracking-tight">About Tiniali Dental Clinic</h1>
                         <p className="text-white/90 text-lg md:text-xl font-medium max-w-2xl">Redefining smiles through superspeciality excellence and compassionate care.</p>
                     </div>
                 </div>
@@ -28,7 +28,7 @@ export default function About() {
                         <div className="inline-block px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold uppercase tracking-wider">Our Mission</div>
                         <h2 className="text-primary dark:text-slate-100 text-4xl font-black leading-tight tracking-tight">Your Smile, Our Priority</h2>
                         <p className="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">
-                            At Dentocare Superspeciality Dental Clinic, we are dedicated to redefining oral healthcare. Our mission is to provide comprehensive, high-quality dental services in a comfortable and professional environment.
+                            At Tiniali Dental Clinic, we are dedicated to redefining oral healthcare. Our mission is to provide comprehensive, high-quality dental services in a comfortable and professional environment.
                         </p>
                         <p className="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">
                             We believe every patient deserves a healthy, beautiful smile built on a foundation of trust and clinical excellence. Using cutting-edge technology and evidence-based practices, we ensure the best possible outcomes for every treatment.

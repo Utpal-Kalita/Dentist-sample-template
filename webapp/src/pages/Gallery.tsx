@@ -20,7 +20,7 @@ export default function Gallery() {
                         Our Clinic Gallery
                     </h1>
                     <p className="text-slate-500 dark:text-slate-400 text-lg max-w-2xl lg:mb-4">
-                        Experience the state-of-the-art facilities and heartwarming smiles at Dentocare Superspeciality Dental Clinic.
+                        Experience the state-of-the-art facilities and heartwarming smiles at Tiniali Dental Clinic.
                     </p>
                 </div>
 

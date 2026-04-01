@@ -20,7 +20,7 @@ export default function Navbar() {
                 <div className="text-primary flex items-center justify-center">
                     <span className="material-symbols-outlined text-3xl">dentistry</span>
                 </div>
-                <h2 className="text-heading dark:text-slate-100 text-xl font-bold tracking-tight">Dentocare</h2>
+                <h2 className="text-heading dark:text-slate-100 text-xl font-bold tracking-tight">Tiniali Dental Clinic</h2>
             </Link>
 
             {/* Desktop Nav */}
@@ -42,11 +42,11 @@ export default function Navbar() {
             {/* Desktop CTA */}
             <div className="flex items-center gap-4">
                 <a
-                    href="tel:+919706947440"
+                    href="tel:+916000844179"
                     className="hidden lg:flex items-center gap-2 text-primary font-bold hover:text-primary/80 transition-colors mr-2"
                 >
                     <span className="material-symbols-outlined">call</span>
-                    +91 9706 947440
+                    +91 6000 844179
                 </a>
                 <Link
                     to="/contact"
@@ -78,12 +78,12 @@ export default function Navbar() {
                         </Link>
                     ))}
                     <a
-                        href="tel:+919706947440"
+                        href="tel:+916000844179"
                         className="mt-6 flex items-center justify-center gap-2 rounded-lg h-12 w-[90%] bg-primary/10 text-primary font-bold"
                         onClick={() => setIsOpen(false)}
                     >
                         <span className="material-symbols-outlined">call</span>
-                        Call +91 9706 947440
+                        Call +91 6000 844179
                     </a>
                     <Link
                         to="/contact"

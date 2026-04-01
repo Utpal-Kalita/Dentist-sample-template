@@ -7,10 +7,11 @@ export default function Footer() {
                 <div className="space-y-6">
                     <div className="flex items-center gap-2 text-white">
                         <span className="material-symbols-outlined text-3xl text-primary">dentistry</span>
-                        <h2 className="text-xl font-bold">Dentocare</h2>
+                        <h2 className="text-xl font-bold">Tiniali Dental Clinic</h2>
                     </div>
                     <p className="text-sm leading-relaxed">
-                        Dedicated to providing the highest quality dental healthcare to our community for over 15 years.
+                        Aesthetic specialist: Braces, Invisalign, Veneers & Crowns<br />
+                        RCT, Implants & all Dental Treatments
                     </p>
                     <div className="flex gap-4">
                         <a href="#" className="size-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors">
@@ -35,10 +36,10 @@ export default function Footer() {
                 <div>
                     <h3 className="text-white font-bold mb-6">Clinic Hours</h3>
                     <ul className="space-y-4 text-sm">
-                        <li className="flex justify-between"><span>Mon - Fri</span> <span className="text-white">9:00 AM - 7:00 PM</span></li>
-                        <li className="flex justify-between"><span>Saturday</span> <span className="text-white">9:00 AM - 7:00 PM</span></li>
-                        <li className="flex justify-between"><span>Sunday</span> <span className="text-white">Closed</span></li>
-                        <li className="pt-4 text-primary font-bold">Emergency 24/7 Available</li>
+                        <li className="flex justify-between"><span>Mon, Tue, Wed</span> <span className="text-white">9:00 AM - 7:00 PM</span></li>
+                        <li className="flex justify-between"><span>Thursday</span> <span className="text-white">Closed</span></li>
+                        <li className="flex justify-between"><span>Fri, Sat, Sun</span> <span className="text-white">9:00 AM - 7:00 PM</span></li>
+                        <li className="pt-4 text-primary font-bold">Emergency Care Available</li>
                     </ul>
                 </div>
 
@@ -47,22 +48,22 @@ export default function Footer() {
                     <div className="space-y-4 text-sm">
                         <p className="flex items-start gap-3">
                             <span className="material-symbols-outlined text-primary">location_on</span>
-                            123 Dental Plaza, Health District,<br />Chicago, IL 60601
+                            B.P. tiniali, Opposite to Rangeela wine shop,<br />Tezpur, Assam 784154
                         </p>
                         <p className="flex items-center gap-3">
                             <span className="material-symbols-outlined text-primary">phone_in_talk</span>
-                            +1 (555) 000-1234
+                            +91 6000 844179
                         </p>
                         <p className="flex items-center gap-3">
                             <span className="material-symbols-outlined text-primary">mail</span>
-                            hello@dentocareclinic.com
+                            hello@tinialidental.com
                         </p>
                     </div>
                 </div>
             </div>
 
             <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-800/50 text-center text-xs opacity-60">
-                <p>© {new Date().getFullYear()} Dentocare Superspeciality Clinic. All rights reserved. | Privacy Policy | Terms of Service</p>
+                <p>© {new Date().getFullYear()} Tiniali Dental Clinic. All rights reserved. | Privacy Policy | Terms of Service</p>
             </div>
         </footer>
     );

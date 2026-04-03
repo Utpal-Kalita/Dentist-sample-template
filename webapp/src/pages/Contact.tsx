@@ -48,7 +48,7 @@ export default function Contact() {
                                 </div>
                                 <div className="space-y-2">
                                     <label htmlFor="phone" className="text-sm font-semibold text-slate-700 dark:text-slate-300">Phone Number</label>
-                                    <input required type="tel" id="phone" name="phone" value={formData.phone} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white" placeholder="+91 60008 44179" />
+                                    <input required type="tel" id="phone" name="phone" value={formData.phone} onChange={handleChange} className="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary/50 transition-all dark:text-white" placeholder="+1 (555) 123-4567" />
                                 </div>
                             </div>
 
@@ -87,7 +87,7 @@ export default function Contact() {
                                 <div>
                                     <h4 className="font-bold text-slate-900 dark:text-slate-100 mb-1">Clinic Address</h4>
                                     <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
-                                        B.P. tiniali, Opposite to Rangeela wine shop,<br />Tezpur, Assam 784154
+                                        123 Wellness Avenue, Suite 200,<br />Springfield, ST 12345
                                     </p>
                                 </div>
                             </div>
@@ -98,7 +98,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="font-bold text-slate-900 dark:text-slate-100 mb-1">Phone</h4>
-                                    <a href="tel:+916000844179" className="text-slate-600 dark:text-slate-400 text-sm hover:text-primary transition-colors block">+91 6000 844179</a>
+                                    <a href="tel:+15551234567" className="text-slate-600 dark:text-slate-400 text-sm hover:text-primary transition-colors block">+1 (555) 123-4567</a>
                                 </div>
                             </div>
 
@@ -108,7 +108,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="font-bold text-slate-900 dark:text-slate-100 mb-1">Email</h4>
-                                    <a href="mailto:hello@tinialidental.com" className="text-slate-600 dark:text-slate-400 text-sm hover:text-primary transition-colors block">hello@tinialidental.com</a>
+                                    <a href="mailto:hello@sampledentalclinic.com" className="text-slate-600 dark:text-slate-400 text-sm hover:text-primary transition-colors block">hello@sampledentalclinic.com</a>
                                 </div>
                             </div>
 
@@ -118,7 +118,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h4 className="font-bold text-slate-900 dark:text-slate-100 mb-1">WhatsApp Chat</h4>
-                                    <a href="https://wa.me/916000844179" target="_blank" rel="noopener noreferrer" className="text-green-600 text-sm font-semibold hover:underline block">Message us now</a>
+                                    <a href="https://wa.me/15551234567" target="_blank" rel="noopener noreferrer" className="text-green-600 text-sm font-semibold hover:underline block">Message us now</a>
                                 </div>
                             </div>
                         </div>

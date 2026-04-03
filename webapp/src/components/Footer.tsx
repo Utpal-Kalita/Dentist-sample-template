@@ -7,7 +7,7 @@ export default function Footer() {
                 <div className="space-y-6">
                     <div className="flex items-center gap-2 text-white">
                         <span className="material-symbols-outlined text-3xl text-primary">dentistry</span>
-                        <h2 className="text-xl font-bold">Tiniali Dental Clinic</h2>
+                        <h2 className="text-xl font-bold">Sample Dental Clinic</h2>
                     </div>
                     <p className="text-sm leading-relaxed">
                         Aesthetic specialist: Braces, Invisalign, Veneers & Crowns<br />
@@ -48,22 +48,22 @@ export default function Footer() {
                     <div className="space-y-4 text-sm">
                         <p className="flex items-start gap-3">
                             <span className="material-symbols-outlined text-primary">location_on</span>
-                            B.P. tiniali, Opposite to Rangeela wine shop,<br />Tezpur, Assam 784154
+                            123 Wellness Avenue, Suite 200,<br />Springfield, ST 12345
                         </p>
                         <p className="flex items-center gap-3">
                             <span className="material-symbols-outlined text-primary">phone_in_talk</span>
-                            +91 6000 844179
+                            +1 (555) 123-4567
                         </p>
                         <p className="flex items-center gap-3">
                             <span className="material-symbols-outlined text-primary">mail</span>
-                            hello@tinialidental.com
+                            hello@sampledentalclinic.com
                         </p>
                     </div>
                 </div>
             </div>
 
             <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-800/50 text-center text-xs opacity-60">
-                <p>© {new Date().getFullYear()} Tiniali Dental Clinic. All rights reserved. | Privacy Policy | Terms of Service</p>
+                <p>© {new Date().getFullYear()} Sample Dental Clinic. All rights reserved. | Privacy Policy | Terms of Service</p>
             </div>
         </footer>
     );

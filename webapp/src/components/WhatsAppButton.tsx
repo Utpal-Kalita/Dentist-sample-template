@@ -17,8 +17,8 @@ export default function WhatsAppButton() {
             style={{ opacity: isVisible ? 1 : 0, pointerEvents: isVisible ? 'auto' : 'none' }}
         >
             <FloatingWhatsApp
-                phoneNumber="+916000844179"
-                accountName="Tiniali Dental Clinic"
+                phoneNumber="+15551234567"
+                accountName="Sample Dental Clinic"
                 statusMessage="Available Mon–Sat 9am–7pm"
                 initialMessageByClient="Hi, I'd like to book a dental appointment"
                 tooltipText="Chat with us on WhatsApp"

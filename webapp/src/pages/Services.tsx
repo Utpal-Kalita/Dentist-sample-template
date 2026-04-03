@@ -48,7 +48,7 @@ export default function Services() {
             <section className="bg-primary text-white py-20 px-6 md:px-20 overflow-hidden relative mt-12">
                 <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
                     <div className="flex-1 space-y-8 z-10">
-                        <h2 className="text-4xl lg:text-5xl font-bold tracking-tight">Why Patients Choose Tiniali Dental Clinic</h2>
+                        <h2 className="text-4xl lg:text-5xl font-bold tracking-tight">Why Patients Choose Our Clinic</h2>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
                             <div className="flex items-start gap-4">
                                 <span className="material-symbols-outlined text-accent text-3xl">verified_user</span>
